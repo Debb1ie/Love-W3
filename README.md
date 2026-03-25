@@ -30,7 +30,7 @@ A beautifully crafted, single-page website dedicated to the theme of love. Built
 
 ---
 
-##  Getting Started
+##  Getting Started...
 
 No build tools or installation required.
 
