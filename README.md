@@ -56,7 +56,7 @@ love-website/
 
 ---
 
-## 🛠 Built With
+## 🛠 Built With...
 
 - **HTML5** — semantic structure
 - **CSS3** — custom properties, keyframe animations, grid layout, backdrop filters
