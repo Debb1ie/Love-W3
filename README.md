@@ -46,7 +46,7 @@ Or simply double-click `love.html` to open it in your browser.
 
 ---
 
-## 📁 Project Structure
+## 📁 Project Structure...
 
 ```
 love-website/
